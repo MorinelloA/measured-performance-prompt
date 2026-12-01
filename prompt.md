@@ -603,7 +603,9 @@ into `evidence/plant/`.
    oracle fix found here records that oracle again; the timings stand.
 
 Then freeze the setup, and write `measures.md` and `oracles.md`. Replace the plan's expected counts with the real
-ones, and tell me where they differ.
+ones, and tell me where they differ. Before you freeze, check the harness against every line of the plan's
+measurement design and record each difference in `measures.md` with its reason: a harness built to its own slice
+drifts from its plan, and one run found sixteen such differences only at Step 8, too late to change a frozen part.
 
 ## Step 4: the baseline table
 
